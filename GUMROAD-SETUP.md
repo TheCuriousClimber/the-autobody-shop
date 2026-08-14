@@ -25,7 +25,7 @@ in the table so they match automatically.
 | `fuel-tank`          | Fuel Tank — Work Capacity (Endurance program) | $35      | Digital program |
 | `exterior`           | Exterior — Aesthetics & Protection (Prehab)    | $29      | Digital program |
 | `full-build-bundle`  | The Full Build Bundle (all 4 packages)         | $99      | Digital bundle |
-| `lift-kit`           | Video Assessment + Personalized Lift Kit       | $149     | Service (coached) |
+| `lift-kit-auto`      | Video Assessment + Personalized Lift Kit       | $149     | Service (coached) |
 | `coaching-retune`    | Coaching Retune (monthly)                      | $79/mo   | Membership |
 | `race-fuel`          | Race Fuel — nutrition plan                      | $19      | Digital plan |
 | `full-rebuild`       | Full Rebuild — nutrition plan                   | $19      | Digital plan |

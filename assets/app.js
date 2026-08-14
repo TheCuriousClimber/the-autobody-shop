@@ -33,7 +33,9 @@
     "exterior":          "exterior",
     "full-build-bundle": "full-build-bundle",
     // --- Automatic: coached ---
-    "lift-kit":          "lift-kit",
+    // permalink differs from the data-product key to avoid colliding with the
+    // Curious Climber "lift-kit" product on a shared Gumroad account
+    "lift-kit":          "lift-kit-auto",
     "coaching-retune":   "coaching-retune",
     // --- Gas Station: nutrition ---
     "race-fuel":         "race-fuel",
