@@ -15,8 +15,8 @@
 (function () {
   "use strict";
 
-  /* relative prefix to reach /legal/ from any page depth (root vs /legal/) */
-  var LEGAL = /\/legal\//.test(location.pathname) ? "" : "legal/";
+  /* relative prefix to reach /legal/ from any page depth (root, /legal/, /posts/) */
+  var LEGAL = /\/(posts|legal)\//.test(location.pathname) ? "../legal/" : "legal/";
 
   // >>> THE ONLY LINE YOU MUST EDIT TO GO LIVE <<<
   // While this is "" the whole site stays in safe demo mode (nothing charged).
@@ -33,7 +33,9 @@
     "exterior":          "exterior",
     "full-build-bundle": "full-build-bundle",
     // --- Automatic: coached ---
-    "lift-kit":          "lift-kit",
+    // permalink differs from the data-product key to avoid colliding with the
+    // Curious Climber "lift-kit" product on a shared Gumroad account
+    "lift-kit":          "lift-kit-auto",
     "coaching-retune":   "coaching-retune",
     // --- Gas Station: nutrition ---
     "race-fuel":         "race-fuel",
